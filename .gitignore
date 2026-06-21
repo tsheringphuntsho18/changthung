@@ -1,0 +1,25 @@
+# Local Netlify folder
+.netlify
+.claude
+.vscode
+.agents
+.tanstack
+node_modules
+dist
+build
+coverage
+*.log
+*.env
+.DS_Store
+.idea
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.bak
+*.tmp
+*.swp
+*.zip
+*.tar.gz
+*.tgz
+netlify.toml
+AGENTS.md
