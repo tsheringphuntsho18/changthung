@@ -1,4 +1,4 @@
-# Phob & Sip — Bhutanese Drinking Games
+# Phob & Ara — Bhutanese Drinking Games
 
 A minimalist, mobile-first single-page web application featuring three culturally rich Bhutanese drinking games. Built with a deep charcoal aesthetic and Bhutanese Marigold Gold accents.
 
